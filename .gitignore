@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 环境变量（API密钥）
+.env
+.env.*
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# 虚拟环境
+venv/
+.venv/
+env/
